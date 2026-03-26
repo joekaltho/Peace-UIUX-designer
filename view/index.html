@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peace James Kaltho | UI/UX Designer</title>
+  <link rel="stylesheet" href="../assests/css/style.css">
+  <!-- Font Awesome 6 (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Google Fonts (optional) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+  <!-- NAVIGATION -->
+  <nav>
+    <h3 class="logo"></h3>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="about.html">About me</a></li>
+      <li><a href="projects.html">Portfolio</a></li>
+      <li><a href="#contact">Contact me</a></li>
+    </ul>
+    <button class="btn btn-primary hire-btn">Hire Me</button>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero animate-on-scroll">
+    <div class="hero-text">
+      <p>Hi I am</p>
+      <h1>Peace James Kaltho</h1>
+      <h2>UI/UX designer</h2>
+       <div class="profile-links">
+            <a href="mailto:peacejameskaltho@gmail.com" target="_blank">
+            <i class="fas fa-envelope"></i>
+            </a>
+            <a href="https://github.com/" target="_blank">
+            <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/" target="_blank">
+            <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://twitter.com/" target="_blank">
+            <i class="fab fa-twitter"></i>
+            </a>
+          </div>
+      <a href="resume.pdf" class="btn btn-outline" download>
+        <i class="fas fa-download"></i> Download CV
+      </a>
+      <div class="stats">
+        <div class="stat-box">2+ years<br>Experience</div>
+        <div class="stat-box">9+<br>Projects</div>
+        <div class="stat-box">80+<br>Clients</div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="../assests/images/porfolio.png" alt="Peace James Kaltho">
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="services animate-on-scroll">
+    <h2>Services</h2>
+    <div class="service-grid">
+      <div class="service">
+        <h3>UX Research</h3>
+        <p>User research and analysis to inform design decisions.</p>
+      </div>
+      <div class="service">
+        <h3>UI Design</h3>
+        <p>Creating intuitive and visually appealing user interfaces.</p>
+      </div>
+      <div class="service">
+        <h3>Prototyping</h3>
+        <p>Creating interactive prototypes to test and refine design concepts.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about animate-on-scroll">
+    <div class="about-img">
+      <img src="../assests/images/porfolio1.jpeg" alt="Peace James Kaltho">
+    </div>
+    <div class="about-text">
+      <h2>About Me</h2>
+      <div class="subtitle">User Interface & User Experience</div>
+      <p>
+        I'm a UI/UX designer who turns ideas into reality, user-friendly digital experiences.
+        I blend creativity with structure—focusing on the "why" behind design decisions and the
+        "how" that makes the final product work seamlessly.
+      </p>
+      <p>
+        My passion is user-centered. I start by understanding users and goals from their first interaction
+        with a brand, followed by high-fidelity UI design, prototype creation, and refined designs based on
+        real feedback. I create visually appealing, usable interfaces, ensuring accessibility and interactivity.
+        I also collaborate with developers to ensure seamless implementation.
+      </p>
+      <p>
+        My goal is simple: create engaging experiences that look great, feel great, and deliver memorable results.
+        If you're looking for a project and want to make it easier to see, I'd love to collaborate.
+      </p>
+      <a href="resume.pdf" class="btn btn-outline" download>
+        <i class="fas fa-download"></i> Download CV
+      </a>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION (with animated circles) -->
+  <section class="skills animate-on-scroll">
+    <div class="skill" data-percent="100">
+      <div class="circle"><i class="fa-brands fa-figma"></i></div>
+      <h3>100%</h3>
+      <p>Figma</p>
+    </div>
+    <div class="skill" data-percent="85">
+      <div class="circle"><i class="fa-brands fa-adobe"></i></div>
+      <h3>85%</h3>
+      <p>Adobe XD</p>
+    </div>
+    <div class="skill" data-percent="85">
+      <div class="circle"><i class="fa-solid fa-camera"></i></div>
+      <h3>85%</h3>
+      <p>Photoshop</p>
+    </div>
+    <div class="skill" data-percent="60">
+      <div class="circle"><i class="fa-solid fa-pen-nib"></i></div>
+      <h3>60%</h3>
+      <p>Illustrator</p>
+    </div>
+    <div class="skill" data-percent="70">
+      <div class="circle"><i class="fa-solid fa-pencil"></i></div>
+      <h3>70%</h3>
+      <p>Pixso</p>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO SECTION with filter -->
+  <section id="portfolio" class="portfolio animate-on-scroll">
+    <h2>Portfolio</h2>
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="ai">AI</button>
+      <button class="filter-btn" data-filter="website">Website Design</button>
+      <button class="filter-btn" data-filter="app">App Mobile Design</button>
+      <button class="filter-btn" data-filter="dashboard">App Dashboard</button>
+      <button class="filter-btn" data-filter="branding">Branding</button>
+    </div>
+    <div class="portfolio-grid">
+      <div class="portfolio-item" data-category="ai">
+        <img src="https://picsum.photos/id/1/400/300" alt="AI project">
+        <p>AI Project Description</p>
+      </div>
+      <div class="portfolio-item" data-category="website">
+        <img src="https://picsum.photos/id/20/400/300" alt="Website design">
+        <p>Website Design Description</p>
+      </div>
+      <div class="portfolio-item" data-category="app">
+        <img src="https://picsum.photos/id/26/400/300" alt="App mobile design">
+        <p>App Mobile Design Description</p>
+      </div>
+      <div class="portfolio-item" data-category="dashboard">
+        <img src="https://picsum.photos/id/29/400/300" alt="Dashboard">
+        <p>App Dashboard Description</p>
+      </div>
+      <div class="portfolio-item" data-category="branding">
+        <img src="https://picsum.photos/id/39/400/300" alt="Branding">
+        <p>Branding Description</p>
+      </div>
+      <div class="portfolio-item" data-category="ai">
+        <img src="https://picsum.photos/id/42/400/300" alt="AI project 2">
+        <p>AI Project Description</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact animate-on-scroll">
+    <h2>Contact me</h2>
+    <form id="contact-form">
+      <div class="form-grid">
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="tel" placeholder="Phone Number">
+        <input type="text" placeholder="Location">
+        <textarea placeholder="Your message..." rows="5" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+  <!-- quick links -->
+  <nav>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="about.html">About me</a></li>
+      <li><a href="projects.html">Portfolio</a></li>
+      <li><a href="#contact">Contact me</a></li>
+    </ul>
+  </nav>
+    <p>&copy; 2026 Peace James Kaltho. the UIUX Designer Behind the Magic.</p>
+    <p>&acute; <span class="developed-by">developed by joekaltho</span>  <a href="https://github.com/joekaltho" target="_blank" class="footer-github">
+            <i class="fab fa-github"></i></a></p>
+  </footer>
+</div>
+
+<script src="../assests/js/app.js"></script>
+</body>
+</html>
